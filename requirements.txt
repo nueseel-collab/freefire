@@ -1,1 +1,4 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+git+https://github.com/CSSLab/maia3
 
